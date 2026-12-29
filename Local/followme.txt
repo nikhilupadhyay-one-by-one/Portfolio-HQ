@@ -1,0 +1,19 @@
+Note read me - should work for all fields since later resume will be made from these pages as its more efficient to simply take content from an organized page rather than keep searching projects to find everything - so later when we change fields be it apart from tech to say economics - we could pick up later - we will go step by step
+first optimise the current ones then we will individually guide which ones to update after showing the project zip files -->
+
+Instrucitons
+0. website should be highly customisable simply speaking from website whatever we want should be there, like for example any role we want to apply for instead of searching in the project fiels we could just go in website and fetch it spealisation wise so it reduces our workload. The website should have stuff for all specialisation and fields as much as possible.
+1. get claude to add projects individually taking strongest possible points from every angle and fields and show it be it any or all fields be it tech or finance or economics or anything or everything. MAX EFFECTIVE POINTS NO TRASH POINTS FOR ANY AND ALL FIELDS
+2. should work for all the fields since resume will be built from this and resume can be tailoured to specific fields in minutes - this page though will simply act as a doc which contains all the stuff in max quality - from here we extract what we need specifically thats it.
+3. Should have high, most priority and max effective points all fields.
+
+
+Note from phone - Build master resume from the portfolio site - strongest - can be used to apply for all and any roles instead of current only qa roles.Highly custom resume for any role we apply.
+
+
+<!-- Note read me - get claude to add projects individually taking strongest possible points from every angle and fields and show it - should work for all fields since later resume will be made from these pages as its more efficient to simply take content from an organized page rather than keep searching projects to find everything - so later when we change fields be it apart from tech to say economics - we could pick up later - we will go step by step -->
+<!-- first optimise the current ones then we will individually guide which ones to update after showing the project zip files -->
+
+
+Current Optimised Stuff for all
+1. Links are a GO
